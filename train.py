@@ -7,9 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1ODGWNZlt7aYDIWxKPclzgKUn_NYni9o2
 """
 
-# 1. Install kagglehub to fetch the official dataset cleanly
-!pip install -q kagglehub
-
 import os
 import kagglehub
 import torch
