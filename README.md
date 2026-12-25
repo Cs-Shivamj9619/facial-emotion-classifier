@@ -1,6 +1,6 @@
 # Real-Time Facial Emotion Classifier
 
-A PyTorch Convolutional Neural Network (`EmotionBrain`) trained on the [FER-2013](https://www.kaggle.com/datasets/msambare/fer2013) dataset to classify 7 facial expressions in real time via webcam.
+A PyTorch Convolutional Neural Network (`EmotionBrain`) trained on the FER-2013 dataset to classify 7 facial expressions in real time via webcam.
 
 ## Supported Emotions
 `angry` | `disgust` | `fear` | `happy` | `neutral` | `sad` | `surprise`
@@ -12,15 +12,31 @@ A PyTorch Convolutional Neural Network (`EmotionBrain`) trained on the [FER-2013
 - `haarcascade_frontalface_default.xml` — OpenCV Haar Cascade classifier for frontal face detection.
 - `requirements.txt` — Python dependencies.
 
-## Model Performance
+## Model Details
 - **Dataset:** FER-2013 (`msambare/fer2013`)
-- **Epochs:** 15
-- **Training Accuracy:** 63.44%
-- **Validation / Test Accuracy:** *(Add your test-set accuracy and confusion matrix here)*
+- **Architecture:** 3-block Convolutional Neural Network (`EmotionBrain`)
+- **Training:** 15 epochs (63.44% training accuracy)
 
 ## How to Run
 
 1. Clone the repository:
-   ```bash
-   git clone [https://github.com/Cs-Shivamj9619/facial-emotion-classifier.git](https://github.com/Cs-Shivamj9619/facial-emotion-classifier.git)
-   cd facial-emotion-classifier
+
+        git clone https://github.com/Cs-Shivamj9619/facial-emotion-classifier.git
+        cd facial-emotion-classifier
+
+2. Install dependencies:
+
+        pip install -r requirements.txt
+
+3. Run real-time webcam detection:
+
+        python camera.py
+
+## Retraining the Model (Optional)
+
+With Kaggle access configured, run:
+
+        python train.py
+
+## Tech Stack
+Python • PyTorch • torchvision • OpenCV • Pillow • NumPy • kagglehub
